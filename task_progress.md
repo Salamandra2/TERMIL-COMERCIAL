@@ -1,0 +1,18 @@
+- [x] Analyze project structure
+- [x] Verify code availability
+- [x] Run code
+- [ ] Set up necessary files
+- [ ] Implement main functionality
+- [ ] Handle edge cases
+- [ ] Test the implementation
+- [ ] Verify results
+- [ ] Check project structure
+- [ ] Gather more information about project structure
+- [ ] Review project documentation
+- [ ] List files in backend directory
+- [ ] Ask user for more information
+- [ ] Execute command to check for main.py
+- [ ] Ask user for more information about main.py location
+- [ ] Read project documentation
+- [ ] Execute command to check for README.md
+- [ ] Ask user for more information about project structure
